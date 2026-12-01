@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS AI",
+  "description": "Futuristic personal AI assistant featuring an animated Indian virtual companion, bilingual Hindi and English voice, Gemini AI via Firebase AI Logic, personal Cloud Firestore memory, weather, and media controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">JARVIS AI</string>
+    <string name="notification_listener_label">JARVIS WhatsApp Reader</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_voice">Voice</string>
+    <string name="nav_memories">Memories</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Dashboard & Greetings -->
+    <string name="greeting_morning">Good Morning, %1$s</string>
+    <string name="greeting_afternoon">Good Afternoon, %1$s</string>
+    <string name="greeting_evening">Good Evening, %1$s</string>
+    <string name="greeting_morning_hi">सुप्रभात, %1$s</string>
+    <string name="greeting_afternoon_hi">नमस्कार, %1$s</string>
+    <string name="greeting_evening_hi">शुभ संध्या, %1$s</string>
+    <string name="assistant_subtitle">JARVIS AI • At your service, Sir</string>
+    <string name="assistant_subtitle_hi">जार्विस एआई • आपकी सेवा में, सर</string>
+
+    <!-- Notices -->
+    <string name="offline_ai_notice">Local Offline AI Mode — Live Gemini responses require Firebase AI Logic.</string>
+    <string name="offline_ai_notice_hi">लोकल ऑफलाइन एआई मोड — लाइव जेमिनी के लिए Firebase AI Logic आवश्यक है।</string>
+    <string name="avatar_content_desc">JARVIS AI virtual companion avatar</string>
+    <string name="voice_button_content_desc">Activate JARVIS voice assistant</string>
+    <string name="settings_content_desc">Open JARVIS settings and privacy controls</string>
+    <string name="back_content_desc">Navigate back</string>
+
+    <!-- Modules -->
+    <string name="module_phone_title">Phone Assistant</string>
+    <string name="module_phone_subtitle">Voice dial, contacts &amp; call state</string>
+    <string name="module_whatsapp_title">WhatsApp</string>
+    <string name="module_whatsapp_subtitle">Notification reader &amp; voice replies</string>
+    <string name="module_social_title">Social Studio</string>
+    <string name="module_social_subtitle">Instagram Reels &amp; Facebook</string>
+    <string name="module_youtube_title">YouTube Studio</string>
+    <string name="module_youtube_subtitle">Metadata, upload &amp; thumbnail</string>
+    <string name="module_video_title">AI Video Editor</string>
+    <string name="module_video_subtitle">Trim, merge, crop &amp; 1080p export</string>
+    <string name="module_privacy_title">Privacy &amp; Controls</string>
+    <string name="module_privacy_subtitle">Permissions, voice &amp; data vault</string>
+</resources>
